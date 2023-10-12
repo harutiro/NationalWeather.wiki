@@ -10,3 +10,7 @@ https://qiita.com/cnakano/items/ff3fd90f685f4ca363cc
 https://weather.tsukumijima.net/
 
 これで今回はやってこうかな
+
+# 天気をどれくらい細かい地域で行うか
+今回は、特に47都道府県としか言われていないため、47都道府県の県庁所在地で行うこととする。
+
